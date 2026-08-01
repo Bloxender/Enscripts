@@ -2,8 +2,8 @@
     ================================================================
     [ SCRIPT INFORMATION ]
     Project: Custom Script
-    Author: OYB
-    YouTube: https://www.youtube.com/channel/UCAlXXV1Hbvf7WbfXARuVtiQ
+    Author: Zynex
+    YouTube: https://www.youtube.com/@CVX_Zynex
     
     [ TERMS AND CONDITIONS ]
     - You ARE allowed to use and modify this script for your own games.
